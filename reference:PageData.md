@@ -18,7 +18,7 @@ Id of the User who is the Author of the page
 The date the page is created.
 
 ## Key `Online`
-* Type: `int`¨
+* Type: `int`
 
 `1` if the page is available for public, `0` if not.
 ## Key `Id`
