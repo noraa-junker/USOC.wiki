@@ -106,6 +106,6 @@ $this->contentHandlers["Test"] = ["Name" => "Test", "URL" => "/test/", "AddHandl
    return $code;
 }, "EditHandler" => function ($Id, $data){
    return true;
-}, "CreateNewContent" => True, "ContentCreateHandler" => "../plugins/Test/new.php", "ContentEditHandler" => "../plugins/Test/edit.php"]
+}, "CreateNewContent" => True, "ContentCreateHandler" => "../plugins/Test/new.php", "ContentEditHandler" => "../plugins/Test/edit.php"];
 ```
 
