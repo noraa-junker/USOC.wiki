@@ -74,6 +74,24 @@ PageData array.
 
 See: [[reference:PageData]]
 
+## Key `CreateNewContent`
+* Type: `boolean`
+Sets the permission for the admin user if he can create content.
+
+## Key `ContentCreateHandler`
+* Type: `string`
+Sets how creating a new content page in admin looks like.
+Two options are available:
+1. "Text": Open's text editor
+2. File path: Path to a file that gets included.
+
+## Key `ContentEditHandler`
+* Type: `string`
+Sets how creating a new content page in admin looks like.
+Two options are available:
+1. "Text": Open's text editor
+2. File path: Path to a file that gets included.
+
 ## Example 
 ```PHP
 $this->contentHandlers["Test"] = ["Name" => "Test", "URL" => "/test/", "AddHandler" => function ($Id, $data){
@@ -88,5 +106,6 @@ $this->contentHandlers["Test"] = ["Name" => "Test", "URL" => "/test/", "AddHandl
    return $code;
 }, "EditHandler" => function ($Id, $data){
    return true;
-}]
+}, "CreateNewContent" => True, "ContentCreateHandler" => "../plugins/Test/new.php", "ContentEditHandler" => "../plugins/Test/edit.php"]
 ```
+
