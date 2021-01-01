@@ -5,7 +5,7 @@
 5. Click on the entry in the table that you have created.
 6. Click "Download JSON".
 7. Open settings in USOC.
-8. Set "Client id" to your "Client id".
+8. Set "Client id" to your "Client id". (without ".apps.googleusercontent.com")
 9. Go to the `/login` folder.
 10. Copy your downloaded JSON in there.
 11. Rename this file to `client_string.json`.
