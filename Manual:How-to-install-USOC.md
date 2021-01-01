@@ -56,8 +56,7 @@ INSERT INTO `settings` (`Id`, `Name`, `Value`, `Type`) VALUES
 (14, 'style.light.filename', 'css.php', 'Text'),
 (15, 'style.dark.filename', 'cssblack.php', 'Text'),
 (16, 'oAuth.google.client_id', '', 'Text'),
-(17, 'oAuth.google.client_id', '', 'Text'),
-(18, '2fa.enabled', '1', 'Bool');
+(17, '2fa.enabled', '1', 'Bool');
 
 
 CREATE TABLE `sites` (
