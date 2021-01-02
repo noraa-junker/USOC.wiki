@@ -12,6 +12,10 @@ The name is the name of the plugin
 * Type: `string`
 
 Name of the database
+## Key `DisplayName`
+* Type: `string`
+
+Name of the plugin shown for the user. In the best case it's a translated string
 
 ## Key `URL`
 * Type: `string`
