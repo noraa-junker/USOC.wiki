@@ -7,15 +7,16 @@ It exists out of a database and a file that declares how the content should be h
 # The plugin API
 To add a plugin you must add a key with a other array to the `$U->contentHandlers[]` array.
 ## Name of the key
-The name is the name of the plugin
+The name is the name of the plugin.
 ## Key `Name`
 * Type: `string`
 
-Name of the database
+Name of the database.
+
 ## Key `DisplayName`
 * Type: `string`
 
-Name of the plugin shown for the user. In the best case it's a translated string
+Name of the plugin shown for the user. In the best case it's a translated string. (It should match to "Create/Upload new ..."(for example "Create/Upload new _blog page_")
 
 ## Key `URL`
 * Type: `string`
