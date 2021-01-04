@@ -1,0 +1,11 @@
+# Class `U`
+* [`$version`](https://github.com/Case-Games/USOC/wiki/reference:U--$version)
+* [`$versionCode`](https://github.com/Case-Games/USOC/wiki/reference:U--$version)
+# Programming
+* [[Placeholder variables|reference:Placeholder-variables]]
+# Files
+* [[configuration.php|reference:configuration.php]]
+# Special arrays
+* [[PageData|reference:pagedata]]
+# Other things
+* [[Plugin API|reference:Plugin API]]
