@@ -18,6 +18,16 @@ Name of the database.
 
 Name of the plugin shown for the user. In the best case it's a translated string. (It should match to "Create/Upload new ..."(for example "Create/Upload new _blog page_")
 
+## Key `Author`
+* Type: `string`
+
+Name of the author of the plugin
+
+## Key `InfoURL`
+* Type: `string`
+
+URL to the info of the plugin
+
 ## Key `URL`
 * Type: `string`
 
