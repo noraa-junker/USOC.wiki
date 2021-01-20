@@ -107,7 +107,7 @@ Two options are available:
 1. "Text": Open's text editor
 2. File path: Path to a file that gets included.
 
-## Key `ContentEditHandler`
+## Key `HTML`
 * Type: `boolean`
 * Optional
 * Default: `True`
