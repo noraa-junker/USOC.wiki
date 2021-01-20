@@ -107,6 +107,17 @@ Two options are available:
 1. "Text": Open's text editor
 2. File path: Path to a file that gets included.
 
+## Key `ContentEditHandler`
+* Type: `boolean`
+* Optional
+* Default: `True`
+If set to `False` the code don't get proceed through `htmlspecialchars()`
+
+## Key `PackageVersion`
+* Type: `int`
+Version of the Plugin API.
+Current version: 1
+
 ## Example 
 ```PHP
 $this->contentHandlers["Test"] = ["Name" => "Test", "URL" => "/test/", "AddHandler" => function ($Id, $data){
