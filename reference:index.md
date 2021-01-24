@@ -8,5 +8,6 @@
 * [[configuration.php|reference:configuration.php]]
 # Special arrays
 * [[PageData|reference:pagedata]]
+* [[UserData|reference:userdata]]
 # Other things
 * [[Plugin API|reference:Plugin API]]
