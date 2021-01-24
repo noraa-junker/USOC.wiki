@@ -1,10 +1,10 @@
 Welcome to the USOC wiki!
 
 Manuals:
-* [[Manual:How to install USOC manually]]
 * [[manual:Download-and-install-USOC]]
-
+* [[manual:How to install USOC manually]]
+* [[manual:plugins]]
 Manuals for Github:
-* [[Manual:Create-a-release]]
+* [[manual:Create-a-release]]
 
 
