@@ -6,9 +6,9 @@ They contain Information and settings for USOC.
 Name | Description | Example 
 -- | -- | --
 MYSQL_HOST | The host of the MySql server  | `localhost`
-MYSQL_USER | The MySql user | `.` or `./admin`
-MYSQL_PASSWORD | The MySql user password | `.` or `./admin`
-MYSQL_DATABASE | The MySql Database where USOC is located | `.` or `./admin`
+MYSQL_USER | The MySql user | `root`
+MYSQL_PASSWORD | The MySql user password | `toor`
+MYSQL_DATABASE | The MySql Database where USOC is located | `usoc`
 $USOC["DOMAIN"] | The path to the domain where USOC is created. | `https://localhost`
 $USOC["SITE_PATH"] | The path to the domain where the root folder is located | `.` or `..`
 $USOC["ADMIN_PATH"] | The path to the domain where the admin folder is located | `.` or `./admin`
