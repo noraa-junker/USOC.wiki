@@ -4,6 +4,7 @@
 # Programming
 * [[Placeholder variables|reference:Placeholder-variables]]
 # Files
+* [[Folder index|reference:Folder index]]
 * [[configuration.php|reference:configuration.php]]
 # Special arrays
 * [[PageData|reference:pagedata]]
