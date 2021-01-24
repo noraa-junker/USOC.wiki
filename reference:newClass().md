@@ -5,3 +5,5 @@
 *   Returns `null`
 
 This function creates a new class instance of [[U|reference:U]] if it doesn't already exist.
+
+After this initializing you can access the class with the variable `$U`.
