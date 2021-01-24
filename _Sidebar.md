@@ -1,5 +1,5 @@
 Manuals
-* [[Manual:How to install USOC]]
+* [[Manual:How to install USOC manually]]
 ***
 Github Manuals
 * [[Manual:Create-a-release]]
