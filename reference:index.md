@@ -1,4 +1,4 @@
-# Class `U`
+# Class [`U`](./reference:U)
 * [`$version`](https://github.com/Case-Games/USOC/wiki/reference:U--$version)
 * [`$versionCode`](https://github.com/Case-Games/USOC/wiki/reference:U--$versionCode)
 # Programming
