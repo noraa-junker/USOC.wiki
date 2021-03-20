@@ -7,7 +7,6 @@ Adds a content page
 
 ## Argumets
 ### `$content`
-* `stir
 Kind of the content.
 ### `$name`
 Name of the new page.
