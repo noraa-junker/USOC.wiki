@@ -1,7 +1,6 @@
 # Class `U`
-
-*   Since [Pb2.0Bfx0RCA](https://github.com/Case-Games/USOC/releases/tag/Pb2.0Bfx0RCA)
-*   Defined in `includes/class.inc.php`
+* since [Pb2.0Bfx0RCA](https://github.com/Case-Games/USOC/releases/tag/Pb2.0Bfx0RCA)
+* in file [`/includes/class.inc.php`](https://github.com/Case-Games/USOC/blob/master/includes/class.inc.php)
 
 This class is the main class of USOC.
 
