@@ -1,6 +1,9 @@
 # Class [`U`](./reference:U)
+## Variables
 * [`$version`](https://github.com/Case-Games/USOC/wiki/reference:U--$version)
 * [`$versionCode`](https://github.com/Case-Games/USOC/wiki/reference:U--$versionCode)
+## Functions
+* [`versionNameToCode()`](https://github.com/Case-Games/USOC/wiki/reference:U--versionNameToCode)
 # Programming
 * [[Placeholder variables|reference:Placeholder-variables]]
 # Files
