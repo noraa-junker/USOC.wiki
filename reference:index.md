@@ -1,10 +1,11 @@
 # Class [`U`](./reference:U)
-## Variables
-* [`$version`](https://github.com/Case-Games/USOC/wiki/reference:U--$version)
-* [`$versionCode`](https://github.com/Case-Games/USOC/wiki/reference:U--$versionCode)
 ## Functions
 * [`addPage()`](https://github.com/Case-Games/USOC/wiki/reference:U--addPage)
 * [`versionNameToCode()`](https://github.com/Case-Games/USOC/wiki/reference:U--versionNameToCode)
+## Variables
+* [`$modded`](https://github.com/Case-Games/USOC/wiki/reference:U--$modded)
+* [`$version`](https://github.com/Case-Games/USOC/wiki/reference:U--$version)
+* [`$versionCode`](https://github.com/Case-Games/USOC/wiki/reference:U--$versionCode)
 # Programming
 * [[Placeholder variables|reference:Placeholder-variables]]
 # Files
