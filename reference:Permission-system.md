@@ -40,3 +40,16 @@ The permissions are split up in modules submodules and subsubmodules. If a modul
 |Backend    |Settings        |                    |Can change the settings in the backend| | | |
 |Backend    |Settings        |Advanced            |Can access the advanced settings page in the backend| | | |
 |Backend    |Settings        |Standard            |Can access the settings page in the backend| | | |
+|Backend    |User            |                    |Can access the user edit page in the backend| | | |
+|Backend    |User            |Block               |Can block users on the edit page in the backend| | | |
+|Backend    |User            |Permission          |Can change user groups on the edit page in the backend| | | |
+|Backend    |User            |Search              |Can search users in the backend| | | |
+|Backend    |Create          |                    |Can create new pages in the backend| | | |
+|Backend    |Edit            |                    |Can edit pages in the backend| | | |
+|Backend    |Edit            |Own                 |Can edit own pages in the backend| | | |
+|Backend    |Edit            |Others              |Can edit others pages in the backend| | | |
+|Backend    |Edit            |Change_online_status|Can change the online status of pages in the backend| | | |
+|Backend    |Delete          |                    |Can delete pages in the backend| | | |
+|Backend    |Delete          |Own                 |Can delete own pages in the backend| | | |
+|Backend    |Delete          |Others              |Can delete others pages in the backend| | | |
+|Login      |                |                    |Can access and view pages|1|1|1|1|
