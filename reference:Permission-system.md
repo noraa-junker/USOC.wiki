@@ -32,3 +32,11 @@ The permissions are split up in modules submodules and subsubmodules. If a modul
 |Profile    |Add_2FA         |                    |Can add 2FA to his account|0|1|1|1|
 |Profile    |Add_google_login|                    |Can add his Google Account for log in to his account|0|1|1|1|
 |Profile    |Show_profile_picture|                |Can add and view his profile picture (over gravatar)|0|1|1|1|
+|Backend    |                |                    |Can access the backend| | | |
+|Backend    |Login           |                    |Can login via the backend login| | | |
+|Backend    |About           |                    |Can access the about page in the backend| | | |
+|Backend    |About           |Version             |Can view the version of USOC on the about page in the backend| | | |
+|Backend    |About           |Plugins             |Can view the installed plugins of USOC on the about page in the backend| | | |
+|Backend    |Settings        |                    |Can change the settings in the backend| | | |
+|Backend    |Settings        |Advanced            |Can access the advanced settings page in the backend| | | |
+|Backend    |Settings        |Standard            |Can access the settings page in the backend| | | |
