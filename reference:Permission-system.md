@@ -1,4 +1,3 @@
-> This article is a stub.
 # Permission system
 
 USOC has since [Pb2.4Bfx0](https://github.com/Case-Games/USOC/releases/tag/Pb2.4Bfx0) a permission system that allows server admins to give some user groups rights to do certain things.
