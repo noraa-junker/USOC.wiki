@@ -20,15 +20,15 @@ The permissions are split up in modules submodules and subsubmodules. If a modul
 
 |Module     |Submodule       |Subsubmodule        |Description (the user...) |Standard: Visitor|Standard: User|Standard: Editor|Standard: Administrator|
 |-----------|----------------|--------------------|--------------------------|-----------------|--------------|----------------|-----------------------|
-|Login      |                |                    |Can access normal login and register pages (Backend login can still get accessed)| | | | |
-|Login      |Login           |                    |Can access normal login page| | | | |
-|Login      |Login           |2FA                 |Can login with 2fa| | | | |
-|Login      |Login           |Google_login        |Can login with google account| | | | |
-|Login      |Register        |                    |Can access register page| | | | |
-|Login      |Register        |Without_Mail        |Can register without an e-mail| | | | |
-|Profile    |                |                    |Can access profile page| | | | |
-|Profile    |Change_password |                    |Can change his password| | | |
-|Profile    |Delete_account  |                    |Can delete his account| | | |
-|Profile    |Add_2FA         |                    |Can add 2FA to his account| | | |
-|Profile    |Add_google_login|                    |Can add his Google Account for log in to his account| | | |
-|Profile    |Show_profile_picture|                |Can add and view his profile picture (over gravatar)| | | |
+|Login      |                |                    |Can access normal login and register pages (Backend login can still get accessed)|1|0|0|0|
+|Login      |Login           |                    |Can access normal login page|1|0|0|0|
+|Login      |Login           |2FA                 |Can login with 2fa|1|0|0|0|
+|Login      |Login           |Google_login        |Can login with google account|1|0|0|0|
+|Login      |Register        |                    |Can access register page|1|0|0|0|
+|Login      |Register        |Without_Mail        |Can register without an e-mail|0|0|0|0|
+|Profile    |                |                    |Can access profile page|0|1|1|1|
+|Profile    |Change_password |                    |Can change his password|0|1|1|1|
+|Profile    |Delete_account  |                    |Can delete his account|0|1|1|1|
+|Profile    |Add_2FA         |                    |Can add 2FA to his account|0|1|1|1|
+|Profile    |Add_google_login|                    |Can add his Google Account for log in to his account|0|1|1|1|
+|Profile    |Show_profile_picture|                |Can add and view his profile picture (over gravatar)|0|1|1|1|
