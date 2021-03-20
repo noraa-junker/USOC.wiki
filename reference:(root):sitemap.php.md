@@ -1,4 +1,4 @@
-# File `/sitemap.php`
+# File [`(root)`](./reference:(root)) `/sitemap.php`
 
 Generates a XML sitemap for search engines.
 
