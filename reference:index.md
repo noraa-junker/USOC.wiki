@@ -11,3 +11,4 @@
 * [[UserData|reference:userdata]]
 # Other things
 * [[Plugin API|reference:Plugin API]]
+* [[Permission system|reference:Permission system]]
