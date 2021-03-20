@@ -32,24 +32,24 @@ The permissions are split up in modules submodules and subsubmodules. If a modul
 |Profile    |Add_2FA         |                    |Can add 2FA to his account|0|1|1|1|
 |Profile    |Add_google_login|                    |Can add his Google Account for log in to his account|0|1|1|1|
 |Profile    |Show_profile_picture|                |Can add and view his profile picture (over gravatar)|0|1|1|1|
-|Backend    |                |                    |Can access the backend| | | |
-|Backend    |Login           |                    |Can login via the backend login| | | |
-|Backend    |About           |                    |Can access the about page in the backend| | | |
-|Backend    |About           |Version             |Can view the version of USOC on the about page in the backend| | | |
-|Backend    |About           |Plugins             |Can view the installed plugins of USOC on the about page in the backend| | | |
-|Backend    |Settings        |                    |Can change the settings in the backend| | | |
-|Backend    |Settings        |Advanced            |Can access the advanced settings page in the backend| | | |
-|Backend    |Settings        |Standard            |Can access the settings page in the backend| | | |
-|Backend    |User            |                    |Can access the user edit page in the backend| | | |
-|Backend    |User            |Block               |Can block users on the edit page in the backend| | | |
-|Backend    |User            |Permission          |Can change user groups on the edit page in the backend| | | |
-|Backend    |User            |Search              |Can search users in the backend| | | |
-|Backend    |Create          |                    |Can create new pages in the backend| | | |
-|Backend    |Edit            |                    |Can edit pages in the backend| | | |
-|Backend    |Edit            |Own                 |Can edit own pages in the backend| | | |
-|Backend    |Edit            |Others              |Can edit others pages in the backend| | | |
-|Backend    |Edit            |Change_online_status|Can change the online status of pages in the backend| | | |
-|Backend    |Delete          |                    |Can delete pages in the backend| | | |
-|Backend    |Delete          |Own                 |Can delete own pages in the backend| | | |
-|Backend    |Delete          |Others              |Can delete others pages in the backend| | | |
+|Backend    |                |                    |Can access the backend|0|0|1|1|
+|Backend    |Login           |                    |Can login via the backend login|0|0|1|1|
+|Backend    |About           |                    |Can access the about page in the backend|0|0|0|1|
+|Backend    |About           |Version             |Can view the version of USOC on the about page in the backend|0|0|0|1|
+|Backend    |About           |Plugins             |Can view the installed plugins of USOC on the about page in the backend|0|0|0|1|
+|Backend    |Settings        |                    |Can change the settings in the backend|0|0|0|1|
+|Backend    |Settings        |Advanced            |Can access the advanced settings page in the backend|0|0|0|1|
+|Backend    |Settings        |Standard            |Can access the settings page in the backend|0|0|0|1|
+|Backend    |User            |                    |Can access the user edit page in the backend|0|0|0|1|
+|Backend    |User            |Block               |Can block users on the edit page in the backend|0|0|0|1|
+|Backend    |User            |Permission          |Can change user groups on the edit page in the backend|0|0|0|1|
+|Backend    |User            |Search              |Can search users in the backend|0|0|0|1|
+|Backend    |Create          |                    |Can create new pages in the backend|0|0|1|1|
+|Backend    |Edit            |                    |Can edit pages in the backend|0|0|1|1|
+|Backend    |Edit            |Own                 |Can edit own pages in the backend|0|0|1|1|
+|Backend    |Edit            |Others              |Can edit others pages in the backend|0|0|0|1|
+|Backend    |Edit            |Change_online_status|Can change the online status of pages in the backend|0|0|1|1|
+|Backend    |Delete          |                    |Can delete pages in the backend|0|0|0|1|
+|Backend    |Delete          |Own                 |Can delete own pages in the backend|0|0|0|1|
+|Backend    |Delete          |Others              |Can delete others pages in the backend|0|0|0|1|
 |Login      |                |                    |Can access and view pages|1|1|1|1|
