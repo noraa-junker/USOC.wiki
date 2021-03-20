@@ -17,4 +17,12 @@ The permissions are split up in modules submodules and subsubmodules. If a modul
 ## Built-in permissions
 
 0 means deactivated and 1 means activated
- 
+
+|Module     |Submodule       |Subsubmodule        |Description               |Standard: Visitor|Standard: User|Standard: Editor|Standard: Administrator|
+|-----------|----------------|--------------------|--------------------------|-----------------|--------------|----------------|-----------------------|
+|Login      |                |                    |Can access normal login and register pages (Backend login can still get accessed)| | | | |
+|Login      |Login           |                    |Can access normal login page| | | | |
+|Login      |Login           |2FA                 |Can login with 2fa| | | | |
+|Login      |Login           |Google_login        |Can login with google account| | | | |
+|Login      |Register        |                    |Can access register page| | | | |
+|Login      |Register        |Without_Mail        |Can register without an e-mail| | | | |
