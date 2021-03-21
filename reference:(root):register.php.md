@@ -1,5 +1,5 @@
 # File [`(root)`](./reference:(root)) `/register.php`
-This file generates a register page. Users need to have the permission `Login` `Register`, the settings `login.register_open` and `login.login_open` need to be activated and no user should be logged in to access it.
+This file generates a register page. Users need to have the permission `Login` `Register`, the settings `login.register_open` and `login.login_open` need to be activated and no user should be logged in to access it. If the user don't have access an error message is shown.
 
 ## The form
 The `post` form has following inputs:
