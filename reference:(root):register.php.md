@@ -11,4 +11,4 @@ The `post` form has following inputs:
 |Repeat password|PR|password| 
 |(User standard)||submit| 
 
-After submiting it redirects to [`(root)`](./reference:(root)) [`/login/`](./reference:(root):login) [`/register.php`](./reference:(root):login:register.php)
+After submiting it redirects to [`(root)`](./reference:(root)) [`/login`](./reference:(root):login) [`/register.php`](./reference:(root):login:register.php)
