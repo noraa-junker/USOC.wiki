@@ -19,7 +19,7 @@ The date of creation of the page.
 ### `$online`
 `1` if online, `0` if offline.
 ## Return value
-`True` if page adding has succeeded and `False` if page adding could't finish.
+`True` if page adding has succeeded and `False` if page adding couldn't finish.
 
 ## Example
 ```PHP
