@@ -13,7 +13,7 @@
 * [`$version_code`](https://github.com/Case-Games/USOC/wiki/reference:U--$version_code)
 # Programming
 * [[Placeholder variables|reference:Placeholder-variables]]
-* [[HTTP-errors]]
+* [[HTTP errors|reference:HTTP-errors]]
 # Files
 * [[Folder index|reference:Folder index]]
 * [[configuration.php|reference:configuration.php]]
