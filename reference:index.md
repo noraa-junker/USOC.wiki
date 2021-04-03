@@ -1,6 +1,10 @@
 # Class [`U`](./reference:U)
 ## Functions
 * [`addPage()`](https://github.com/Case-Games/USOC/wiki/reference:U--addPage)
+* [`deletePage()`](https://github.com/Case-Games/USOC/wiki/reference:U--deletePage)
+* [`deleteUser()`](https://github.com/Case-Games/USOC/wiki/reference:U--deleteUser)
+* [`editPage()`](https://github.com/Case-Games/USOC/wiki/reference:U--editPage)
+* [`editSetting()`](https://github.com/Case-Games/USOC/wiki/reference:U--editSetting)
 * [`userHasPermission()`](https://github.com/Case-Games/USOC/wiki/reference:U--userHasPermission)
 * [`versionNameToCode()`](https://github.com/Case-Games/USOC/wiki/reference:U--versionNameToCode)
 ## Variables
