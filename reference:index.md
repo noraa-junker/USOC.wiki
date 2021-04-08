@@ -5,6 +5,7 @@
 * [`deleteUser()`](https://github.com/Case-Games/USOC/wiki/reference:U--deleteUser)
 * [`editPage()`](https://github.com/Case-Games/USOC/wiki/reference:U--editPage)
 * [`editSetting()`](https://github.com/Case-Games/USOC/wiki/reference:U--editSetting)
+* [`getErrorSite()`](https://github.com/Case-Games/USOC/wiki/reference:U--getErrorSite)
 * [`userHasPermission()`](https://github.com/Case-Games/USOC/wiki/reference:U--userHasPermission)
 * [`versionNameToCode()`](https://github.com/Case-Games/USOC/wiki/reference:U--versionNameToCode)
 ## Variables
