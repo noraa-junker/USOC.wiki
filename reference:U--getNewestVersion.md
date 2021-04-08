@@ -11,8 +11,10 @@ It asks the GitHub API for the newest Version of `Case-Games/USOC`.
 None.
 ## Return value
 `["Name" => String|Bool, "Code" => Int, "URL" => String|Bool]`
+
 If getting the version didn't succeed every value is set to `false`.
-An array with the following keys:
+
+Return an array with the following keys:
 ### Name
 Full name of the version (i.e. Pb2.4Bfx0).
 ### Code
