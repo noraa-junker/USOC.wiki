@@ -7,6 +7,8 @@
 * [`editSetting()`](https://github.com/Case-Games/USOC/wiki/reference:U--editSetting)
 * [`getErrorSite()`](https://github.com/Case-Games/USOC/wiki/reference:U--getErrorSite)
 * [`getLang()`](https://github.com/Case-Games/USOC/wiki/reference:U--getLang)
+* [`getNewestVersion()`](https://github.com/Case-Games/USOC/wiki/reference:U--getNewestVersion)
+* [`getPermissionName()`](https://github.com/Case-Games/USOC/wiki/reference:U--getPermissionName)
 * [`userHasPermission()`](https://github.com/Case-Games/USOC/wiki/reference:U--userHasPermission)
 * [`versionNameToCode()`](https://github.com/Case-Games/USOC/wiki/reference:U--versionNameToCode)
 ## Variables
