@@ -10,6 +10,7 @@
 * [`getNewestVersion()`](https://github.com/Case-Games/USOC/wiki/reference:U--getNewestVersion)
 * [`getPermissionName()`](https://github.com/Case-Games/USOC/wiki/reference:U--getPermissionName)
 * [`getProfilePicture()`](https://github.com/Case-Games/USOC/wiki/reference:U--getProfilePicture)
+* [`getSetting()`](https://github.com/Case-Games/USOC/wiki/reference:U--getSetting)
 * [`userHasPermission()`](https://github.com/Case-Games/USOC/wiki/reference:U--userHasPermission)
 * [`versionNameToCode()`](https://github.com/Case-Games/USOC/wiki/reference:U--versionNameToCode)
 ## Variables
