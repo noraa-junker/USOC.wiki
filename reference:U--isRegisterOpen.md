@@ -13,6 +13,7 @@ For true following things need to be true:
 ## Arguments
 None
 ## Return value
+True if registrarion is open, False if not.
 ## Example
 ```PHP
 isRegisterOpen();
