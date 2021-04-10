@@ -5,10 +5,10 @@
 
 Changes the value of a setting. This function doesn't check the permission of the user or other things. This needs to be done before calling the function:
 * Check if setting is blocked.
-* Check if the curretly logged in user has the permission `Backend` `Settings`.
+* Check if the currently logged in user has the permission `Backend` `Settings`.
 * If the setting exists.
 
-## Argumets
+## Arguments
 ### `$name`
 Name of the setting
 ### `$value`
