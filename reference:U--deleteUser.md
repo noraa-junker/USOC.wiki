@@ -5,11 +5,11 @@
 
 Deletes an user with a specific Id.
 
-## Argumets
+## Arguments
 ### `$Id`
 The id of the user to delete.
 ## Return value
-`True` if deleting the user succedded and `False` if not.
+`True` if deleting the user succeeded and `False` if not.
 
 ## Example
 ```PHP
