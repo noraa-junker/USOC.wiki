@@ -1,0 +1,19 @@
+# Function `$U->getProfilePicture($Username):string`
+* since [Pb2.4Bfx0](https://github.com/Case-Games/USOC/releases/tag/Pb2.4Bfx0)
+* returns `bool`
+* in file [`/includes/getProfilePicture.inc.php`](https://github.com/Case-Games/USOC/blob/master/includes/getProfilePicture.inc.php)
+
+Returns a HTML code snippet which contains the Profile Picture of the currently logged in user.
+
+The profile picture will be get from www.gravatar.com.
+
+## Arguments
+### `$Username`
+Name of the user which profile picture should be returned.
+## Return value
+A HTML code like in the example below.
+
+## Example
+```PHP
+$U->getProfilePicture("admin"); // "<img src='https://www.gravatar.com/avatar/{code}' />"
+```
