@@ -1,6 +1,6 @@
 # Function `$U->getProfilePicture($Username):string`
-* since [Pb2.4Bfx0](https://github.com/Case-Games/USOC/releases/tag/Pb2.4Bfx0)
-* returns `bool`
+* since [Pb2.0Bfx0RCA](https://github.com/Case-Games/USOC/releases/tag/Pb2.0Bfx0RCA)
+* returns `string`
 * in file [`/includes/getProfilePicture.inc.php`](https://github.com/Case-Games/USOC/blob/master/includes/getProfilePicture.inc.php)
 
 Returns a HTML code snippet which contains the Profile Picture of the currently logged in user.
