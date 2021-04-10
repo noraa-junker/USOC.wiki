@@ -5,10 +5,11 @@ Welcome to the USOC wiki!
 * [[manual:How to install USOC manually]]
 * [[manual:plugins]]
 * [[manual:Set-up-oAuth-with-google]]
+* [[manual:Create a new page]]
 
 ## Manuals for Github:
 * [[manual:Create-a-release]]
-* [[manual:Create a new page]]
+
 ## Programming for USOC
 * [[reference:index]]
 
