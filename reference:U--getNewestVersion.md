@@ -1,7 +1,7 @@
 # Function `$U->getNewestVersion():array`
 * since [Pb2.4Bfx0](https://github.com/Case-Games/USOC/releases/tag/Pb2.4Bfx0)
 * returns `array`
-* in file [`/includes/getNewestVersion.inc.php`](https://github.com/Case-Games/USOC/blob/master/includes/getNewestVersion.inc.php)
+* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/getNewestVersion.inc.php`](./reference:(root):includes:getNewestVersion.inc.php)
 
 Returns the newest version of USOC.
 
@@ -20,7 +20,7 @@ Full name of the version (i.e. Pb2.4Bfx0).
 ### Code
 The code of the version (i.e. 20240900).
 ### URL
-Url to the download page.
+URL to the download page.
 ## Example
 ```PHP
 $U->getNewestVersion(); // ["Name" => "Pb2.4Bfx0", "Code" => 20240900, "URL" => "https://github.com/Case-Games/USOC/releases/tag/Pb2.4Bfx0"]
