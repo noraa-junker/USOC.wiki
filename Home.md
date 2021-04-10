@@ -8,6 +8,7 @@ Welcome to the USOC wiki!
 
 ## Manuals for Github:
 * [[manual:Create-a-release]]
+* [[manual:Create a new page]]
 ## Programming for USOC
 * [[reference:index]]
 
