@@ -22,16 +22,19 @@
 * [`$versionCode`](https://github.com/Case-Games/USOC/wiki/reference:U--$versionCode)
 ### Depacrated
 * [`$version_code`](https://github.com/Case-Games/USOC/wiki/reference:U--$version_code)
+# Other functions and variables
+## Functions
+* [`newClass()`](https://github.com/Case-Games/USOC/wiki/reference:newClass)
+### Depacrated
+* [`isRegisterOpen()`](https://github.com/Case-Games/USOC/wiki/reference:isRegisterOpen)
+## Variables
+* [[Placeholder variables|reference:Placeholder-variables]]
 # Programming
 * [[Placeholder variables|reference:Placeholder-variables]]
 * [[HTTP errors|reference:HTTP-errors]]
 # Files
 * [[Folder index|reference:Folder index]]
 * [[configuration.php|reference:configuration.php]]
-# Other functions
-* [`newClass()`](https://github.com/Case-Games/USOC/wiki/reference:newClass)
-## Depacrated
-* [`isRegisterOpen()`](https://github.com/Case-Games/USOC/wiki/reference:isRegisterOpen)
 # Special arrays
 * [[PageData|reference:pagedata]]
 * [[UserData|reference:userdata]]
