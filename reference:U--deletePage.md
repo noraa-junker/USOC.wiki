@@ -5,7 +5,7 @@
 
 Deletes a content page
 
-## Argumets
+## Arguments
 ### `$content`
 Kind of the content.
 ### `$name`
