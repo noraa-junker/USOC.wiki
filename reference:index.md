@@ -27,6 +27,8 @@
 # Files
 * [[Folder index|reference:Folder index]]
 * [[configuration.php|reference:configuration.php]]
+# Other functions
+* [`newClass()`](https://github.com/Case-Games/USOC/wiki/reference:newClass)
 # Special arrays
 * [[PageData|reference:pagedata]]
 * [[UserData|reference:userdata]]
