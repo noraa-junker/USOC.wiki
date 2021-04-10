@@ -11,6 +11,7 @@
 * [`getPermissionName()`](https://github.com/Case-Games/USOC/wiki/reference:U--getPermissionName)
 * [`getProfilePicture()`](https://github.com/Case-Games/USOC/wiki/reference:U--getProfilePicture)
 * [`getSetting()`](https://github.com/Case-Games/USOC/wiki/reference:U--getSetting)
+* [`isRegisterOpen()`](https://github.com/Case-Games/USOC/wiki/reference:U--isRegisterOpen)
 * [`userHasPermission()`](https://github.com/Case-Games/USOC/wiki/reference:U--userHasPermission)
 * [`versionNameToCode()`](https://github.com/Case-Games/USOC/wiki/reference:U--versionNameToCode)
 ## Variables
@@ -29,6 +30,8 @@
 * [[configuration.php|reference:configuration.php]]
 # Other functions
 * [`newClass()`](https://github.com/Case-Games/USOC/wiki/reference:newClass)
+## Depacrated
+* [`isRegisterOpen()`](https://github.com/Case-Games/USOC/wiki/reference:isRegisterOpen)
 # Special arrays
 * [[PageData|reference:pagedata]]
 * [[UserData|reference:userdata]]
