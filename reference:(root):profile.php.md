@@ -14,3 +14,5 @@ The page is structured in the following order:
 |Add_google_login|Google oAuth is set up( [More information here](./manual:Set-up-oAuth-with-google))|Shows a button that allows users to add Google Login to their login options. If they already did this they get a button, where they can disconnect their Google Account.|
 |Add_2FA|Setting `2fa.enabled` needs to be activated.|People can connect or disconnect their 2FA acccount with Google Authenticator.|
 |Delete_account||User can delete his account.|
+
+[Imgur](https://i.imgur.com/CmARPk2.png)
