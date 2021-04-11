@@ -41,3 +41,4 @@
 # Other things
 * [[Plugin API|reference:Plugin API]]
 * [[Permission system|reference:Permission system]]
+* [[HTML Check|reference:HTML Check]]
