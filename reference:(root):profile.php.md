@@ -15,4 +15,4 @@ The page is structured in the following order:
 |Add_2FA|Setting `2fa.enabled` needs to be activated.|People can connect or disconnect their 2FA acccount with Google Authenticator.|
 |Delete_account||User can delete his account.|
 
-[Imgur](https://i.imgur.com/CmARPk2.png)
+![Imgur](https://i.imgur.com/CmARPk2.png)
