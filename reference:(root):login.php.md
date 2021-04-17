@@ -26,3 +26,5 @@ The `post` form has following inputs:
 |Username|code|text|autocomplete=false
 |Login!|button|submit| 
 |Abort!|abort|submit| 
+## Javascript scripts
+The scripts for using oAuth with Google are included in the head and the code to initialize it also.
