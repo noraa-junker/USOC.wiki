@@ -31,6 +31,7 @@
 ## ⊜ Variables
 * [`$USOC`](https://github.com/Case-Games/USOC/wiki/reference:$USOC)
 * [[Placeholder variables|reference:Placeholder-variables]]
+* [[Session variables|reference:Session-variables]]
 # 💻 Programming
 * [[Placeholder variables|reference:Placeholder-variables]]
 * [[HTTP errors|reference:HTTP-errors]]
