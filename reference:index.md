@@ -59,6 +59,22 @@
     * ↳📄[sendsite.php](./reference:(root):admin:sendsite.php)
     * ↳📄[settingschangehandler.php](./reference:(root):admin:settingschangehandler.php)
     * ↳📄[uploadFile.php](./reference:(root):admin:uploadFile.php)
+  * ↳📁[images](./reference:(root):images)
+    * ↳📁[icofont](./reference:(root):icofont)
+  * ↳📁[includes](./reference:(root):includes)
+    * ↳📁[AMP](./reference:(root):includes:AMP)
+      * ↳📄[css.css](./reference:(root):includes:AMP:css.css)
+      * ↳📄[head.php](./reference:(root):includes:AMP:head.php)
+    * ↳📁[JS](./reference:(root):includes:JS)
+      * ↳📄[head.php](./reference:(root):includes:JS:.htaccess)
+      * ↳📄[console.js](./reference:(root):includes:JS:console.js)
+    * ↳📁[SettingsAssets](./reference:(root):includes:SettingsAssets)
+      * ↳📄[switch.css](./reference:(root):includes:SettingsAssets:switch.css)
+      * ↳📄[switch.js](./reference:(root):includes:SettingsAssets:switch.js)
+    * ↳📄[.htaccess](./reference:(root):includes:.htaccess)
+    * ↳📄[addPage.inc.php](./reference:(root):includes:addPage.inc.php)
+    * ↳📄[backwards compatibility.php](./reference:(root):includes:backwards%20compatibility.php)
+    * ↳📄[addPage.inc.php](./reference:(root):includes:addPage.inc.php)
 # 🗄 Special arrays
 * [[PageData|reference:pagedata]]
 * [[UserData|reference:userdata]]
