@@ -28,6 +28,7 @@
 ### Depacrated
 * [`isRegisterOpen()`](https://github.com/Case-Games/USOC/wiki/reference:isRegisterOpen)
 ## Variables
+* [`$USOC`](https://github.com/Case-Games/USOC/wiki/reference:$USOC)
 * [[Placeholder variables|reference:Placeholder-variables]]
 # Programming
 * [[Placeholder variables|reference:Placeholder-variables]]
