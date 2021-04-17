@@ -1,4 +1,3 @@
-> This article is a stub
 # Session variables
 This is a list of all used session variables in USOC.
 
