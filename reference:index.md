@@ -110,6 +110,12 @@
     * ↳📄[header.php](./reference:(root):siteelements:header.php)
   * ↳📁[styles](./reference:(root):styles)
   * ↳📁[vendor](./reference:(root):vendor)
+  * ↳📄[.htaccess](./reference:(root):.htaccess)
+  * ↳📄[changepassword.php](./reference:(root):changepassword.php)
+  * ↳📄[changepassword.php](./reference:(root):changepassword.php)
+  * ↳📄[changepassword.php](./reference:(root):changepassword.php)
+  * ↳📄[changepassword.php](./reference:(root):changepassword.php)
+  * ↳📄[changepassword.php](./reference:(root):changepassword.php)
 # 🗄 Special arrays
 * [[PageData|reference:pagedata]]
 * [[UserData|reference:userdata]]
