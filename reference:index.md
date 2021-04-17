@@ -1,3 +1,4 @@
+> Please note that many pages aren't created yet.
 # Class [`U`](./reference:U)
 ## Functions
 * [`addPage()`](https://github.com/Case-Games/USOC/wiki/reference:U--addPage)
@@ -36,6 +37,28 @@
 # Files
 * [[Folder index|reference:Folder index]]
 * [[configuration.php|reference:configuration.php]]
+* [(root)](./reference:(root))
+  * ↳[admin](./reference:(root):admin)
+    * ↳[ckeditor](./reference:(root):admin:ckeditor)
+    * ↳[pages](./reference:(root):admin:pages)
+      * ↳[.htaccess](./reference:(root):admin:pages:.htaccess)
+      * ↳[about.php](./reference:(root):admin:pages:about.php)
+      * ↳[deletepage.php](./reference:(root):admin:pages:deletepage.php)
+      * ↳[editor.php](./reference:(root):admin:pages:editor.php)
+      * ↳[mainpage.php](./reference:(root):admin:pages:mainpage.php)
+      * ↳[settingseditor.php](./reference:(root):admin:pages:settingseditor.php)
+      * ↳[settingseditorsend.php](./reference:(root):admin:pages:settingseditorsend.php)
+      * ↳[settingsoverview.php](./reference:(root):admin:pages:settingsoverview.php)
+      * ↳[useredit.php](./reference:(root):admin:pages:useredit.php)
+      * ↳[usersearch.php](./reference:(root):admin:pages:usersearch.php)
+    * ↳[src](./reference:(root):admin:src)
+    * ↳[2fa.php](./reference:(root):admin:2fa.php)
+    * ↳[configuration.php](./reference:(root):admin:configuration.php)
+    * ↳[index.php](./reference:(root):admin:index.php)
+    * ↳[login.php](./reference:(root):admin:login.php)
+    * ↳[sendsite.php](./reference:(root):admin:sendsite.php)
+    * ↳[settingschangehandler.php](./reference:(root):admin:settingschangehandler.php)
+    * ↳[uploadFile.php](./reference:(root):admin:uploadFile.php)
 # Special arrays
 * [[PageData|reference:pagedata]]
 * [[UserData|reference:userdata]]
