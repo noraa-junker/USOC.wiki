@@ -112,10 +112,15 @@
   * ↳📁[vendor](./reference:(root):vendor)
   * ↳📄[.htaccess](./reference:(root):.htaccess)
   * ↳📄[changepassword.php](./reference:(root):changepassword.php)
-  * ↳📄[changepassword.php](./reference:(root):changepassword.php)
-  * ↳📄[changepassword.php](./reference:(root):changepassword.php)
-  * ↳📄[changepassword.php](./reference:(root):changepassword.php)
-  * ↳📄[changepassword.php](./reference:(root):changepassword.php)
+  * ↳📄[configuration.php](./reference:(root):configuration.php)
+  * ↳📄[localSettings.php](./reference:(root):localSettings.php)
+  * ↳📄[login.php](./reference:(root):login.php)
+  * ↳📄[logout.php](./reference:(root):logout.php)
+  * ↳📄[page.php](./reference:(root):page.php)
+  * ↳📄[profile.php](./reference:(root):profile.php)
+  * ↳📄[register.php](./reference:(root):register.php)
+  * ↳📄[robots.txt](./reference:(root):robots.txt)
+  * ↳📄[sitemap.php](./reference:(root):sitemap.php)
 # 🗄 Special arrays
 * [[PageData|reference:pagedata]]
 * [[UserData|reference:userdata]]
