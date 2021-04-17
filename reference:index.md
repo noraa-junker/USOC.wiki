@@ -75,6 +75,23 @@
     * ↳📄[addPage.inc.php](./reference:(root):includes:addPage.inc.php)
     * ↳📄[backwards compatibility.php](./reference:(root):includes:backwards%20compatibility.php)
     * ↳📄[addPage.inc.php](./reference:(root):includes:addPage.inc.php)
+    * ↳📄[class.inc.php](./reference:(root):includes:class.inc.php)
+    * ↳📄[deletePage.inc.php](./reference:(root):includes:deletePage.inc.php)
+    * ↳📄[deleteUser.inc.php](./reference:(root):includes:deleteUser.inc.php)
+    * ↳📄[editPage.inc.php](./reference:(root):includes:editPage.inc.php)
+    * ↳📄[editSetting.inc.php](./reference:(root):includes:editSetting.inc.php)
+    * ↳📄[getErrorSite.inc.php](./reference:(root):includes:getErrorSite.inc.php)
+    * ↳📄[getLang.inc.php](./reference:(root):includes:getLang.inc.php)
+    * ↳📄[getNewestVersion.inc.php](./reference:(root):includes:getNewestVersion.inc.php)
+    * ↳📄[getPermissionName.inc.php](./reference:(root):includes:getPermissionName.inc.php)
+    * ↳📄[getProfilePicture.inc.php](./reference:(root):includes:getProfilePicture.inc.php)
+    * ↳📄[getSetting.inc.php](./reference:(root):includes:getSetting.inc.php)
+    * ↳📄[isRegisterOpen.inc.php](./reference:(root):includes:isRegisterOpen.inc.php)
+    * ↳📄[userHasPermission.inc.php](./reference:(root):includes:userHasPermission.inc.php)
+    * ↳📄[versionNameToCode.inc.php](./reference:(root):includes:versionNameToCode.inc.php)
+  * ↳📁[install](./reference:(root):install)
+  * ↳📁[lang](./reference:(root):lang)
+  * ↳📁[login](./reference:(root):login)
 # 🗄 Special arrays
 * [[PageData|reference:pagedata]]
 * [[UserData|reference:userdata]]
