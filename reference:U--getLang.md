@@ -1,7 +1,7 @@
 # Function `$U->getLang(string $string):string`
 * since [Pb2.0Bfx0RCA](https://github.com/Case-Games/USOC/releases/tag/Pb2.0Bfx0RCA)
 * returns `string`
-* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/getLang.inc.php`](./reference:(root):includes:getLang.inc.php)
+* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/functions`](./reference:(root):includes:functions)[`/getLang.inc.php`](./reference:(root):includes:getLang.inc.php)
 
 Returns a translated string. It always returns the string of the current language set in the `site.lang` setting. 
 
