@@ -1,4 +1,4 @@
-# File [`(root)`](./reference:(root)) [`/includes`](./reference:(root):includes) [`/functions`](./reference:(root):includes:functions) `/addPage.inc.php`
+# File [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/functions`](./reference:(root):includes:functions)`/addPage.inc.php`
 
 This file contains the function `addPage()` which gets used by the class [`U`](./reference:U).
 
