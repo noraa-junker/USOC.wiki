@@ -1,7 +1,7 @@
 # Function `$U->editPage(string $content, string $name, string $code, int $online):bool`
 * since [Pb2.4Bfx0](https://github.com/Case-Games/USOC/releases/tag/Pb2.4Bfx0)
 * returns `bool`
-* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/editPage.inc.php`](./reference:(root):includes:editPage.inc.php)
+* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/functions`](./reference:(root):includes:functions)[`/editPage.inc.php`](./reference:(root):includes:functions:editPage.inc.php)
 
 Edits a content page
 
