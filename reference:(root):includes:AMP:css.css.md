@@ -1,4 +1,4 @@
-# Folder [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/AMP`](./reference:(root):includes:AMP)`/css.css`
+# File [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/AMP`](./reference:(root):includes:AMP)`/css.css`
 
 This CSS file contains the code for displaying AMP pages.
 
