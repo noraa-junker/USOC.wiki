@@ -1,7 +1,7 @@
 # Function `userHasPermission(string $module, string $submodule = "", string $subsubmodule = "", bool $debug = False):bool`
 * since [Pb2.5Bfx0](https://github.com/Case-Games/USOC/releases/tag/Pb2.5Bfx0)
 * returns `bool`
-* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/userHasPermission.inc.php`](./reference:(root):includes:userHasPermission.inc.php)
+* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/functions`](./reference:(root):includes:functions)[`/userHasPermission.inc.php`](./reference:(root):includes:functions:userHasPermission.inc.php)
 
 Queries if the currently logged in user has a permission to do something. More information for the permission system can be found [[here|reference:permission system]].
 
