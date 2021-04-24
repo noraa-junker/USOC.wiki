@@ -1,7 +1,7 @@
 # Function `$U->getNewestVersion():array`
 * since [Pb2.4Bfx0](https://github.com/Case-Games/USOC/releases/tag/Pb2.4Bfx0)
 * returns `array`
-* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/getNewestVersion.inc.php`](./reference:(root):includes:getNewestVersion.inc.php)
+* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/functions`](./reference:(root):includes:functions)[`/getNewestVersion.inc.php`](./reference:(root):includes:getNewestVersion.inc.php)
 
 Returns the newest version of USOC.
 
