@@ -1,7 +1,7 @@
 # Function `$U->getPermissionName($level):string|array`
 * since [Pb2.5Bfx0](https://github.com/Case-Games/USOC/releases/tag/Pb2.5Bfx0)
 * returns `string|array`
-* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/getPErmissionName.inc.php`](./reference:(root):includes:getPermissionName.inc.php)
+* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/functions`](./reference:(root):includes:functions)[`/getPermissionName.inc.php`](./reference:(root):includes:getPermissionName.inc.php)
 
 Gets the name of a permission level.
 
