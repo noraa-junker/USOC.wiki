@@ -1,6 +1,8 @@
 # Folder [`(root)`](./reference:(root))`/includes`
 
 This folder contains all the files that are used on other pages. Amongst other things the files used for the class [`U`](./reference:U).
+
+## Folder structure
 * 🗄[(root)](./reference:(root))
   * ↳🔴includes
     * ↳📁[AMP](./reference:(root):includes:AMP)
