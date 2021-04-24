@@ -75,7 +75,6 @@
     * ↳📄[.htaccess](./reference:(root):includes:.htaccess)
     * ↳📄[addPage.inc.php](./reference:(root):includes:addPage.inc.php)
     * ↳📄[backwards compatibility.php](./reference:(root):includes:backwards%20compatibility.php)
-    * ↳📄[addPage.inc.php](./reference:(root):includes:addPage.inc.php)
     * ↳📄[class.inc.php](./reference:(root):includes:class.inc.php)
     * ↳📄[deletePage.inc.php](./reference:(root):includes:deletePage.inc.php)
     * ↳📄[deleteUser.inc.php](./reference:(root):includes:deleteUser.inc.php)
