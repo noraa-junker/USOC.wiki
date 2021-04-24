@@ -1,7 +1,7 @@
 # Function `$U->deletePage(string $content, string $name):bool`
 * since [Pb2.3Bfx0](https://github.com/Case-Games/USOC/releases/tag/Pb2.3Bfx0)
 * returns `bool`
-* in file in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/deletePage.inc.php`](./reference:(root):includes:deletePage.inc.php)
+* in file in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/functions`](./reference:(root):includes:functions)[`/deletePage.inc.php`](./reference:(root):includes:functions:deletePage.inc.php)
 
 Deletes a content page
 
