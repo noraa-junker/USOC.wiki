@@ -1,7 +1,7 @@
 # Function `$U->getProfilePicture($Username):string`
 * since [Pb2.0Bfx0RCA](https://github.com/Case-Games/USOC/releases/tag/Pb2.0Bfx0RCA)
 * returns `string`
-* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/getProfilePicture.inc.php`](./reference:(root):includes:getProfilePicture.inc.php)
+* in file [`(root)`](./reference:(root))[`/includes`](./reference:(root):includes)[`/functions`](./reference:(root):includes:functions)[`/getProfilePicture.inc.php`](./reference:(root):includes:functions:getProfilePicture.inc.php)
 
 Returns a HTML code snippet which contains the Profile Picture of the currently logged in user.
 
