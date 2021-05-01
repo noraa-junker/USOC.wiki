@@ -82,7 +82,7 @@
       * ↳📄[userHasPermission.inc.php](./reference:(root):includes:functions:userHasPermission.inc.php)
       * ↳📄[versionNameToCode.inc.php](./reference:(root):includes:functions:versionNameToCode.inc.php)
     * ↳📁[JS](./reference:(root):includes:JS)
-      * ↳📄[head.php](./reference:(root):includes:JS:.htaccess)
+      * ↳📄[.htaccess](./reference:(root):includes:JS:.htaccess)
       * ↳📄[console.js](./reference:(root):includes:JS:console.js)
     * ↳📁[SettingsAssets](./reference:(root):includes:SettingsAssets)
       * ↳📄[switch.css](./reference:(root):includes:SettingsAssets:switch.css)
